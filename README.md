@@ -17,6 +17,7 @@ _Work Experience_
 
 | Project | What it is | Stack |
 |---|---|---|
+| **[PhD Research Assistant](https://github.com/isamkids3/PCP-AI-Research-Assistant)** | ILMUcode hackathon 2026 build: AI research assistant for a real PhD student, with a literature matrix, reference checker and Q&A over her own papers that never invents citations | Python, Streamlit, LangGraph, Supabase, ILMU API |
 | **[ComfyUI MCP Server](https://github.com/isamkids3/comfy-ui-mcp-milrad)** | Lets LLM agents (Claude, Antigravity etc.) trigger and iterate on image/video generation workflows | Python, FastMCP, Docker |
 | **[Radius AI](https://github.com/isamkids3/ai-marketingagent-mr)** | Autonomous marketing agent that generates assets and auto-publishes to social media | FastAPI, LangChain, React, MCP |
 | **[CS Club AI Booth Agent](https://github.com/isamkids3/cpu-recruitmentdrive-project)** | Real-time voice AI co-host with a prompt-injection game ("Trick the Robot Guard") | Next.js, TypeScript, Gemini Live API |
